@@ -1,4 +1,4 @@
-import psycopg2
+import psycopg2  # new
 from psycopg2 import sql
 import sys
 import os
